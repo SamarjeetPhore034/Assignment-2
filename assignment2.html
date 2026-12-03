@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile Card</title>
+
+    <style>
+
+        /* ID Selector */
+        #student-card {
+            width: 350px;
+            padding: 25px;
+            border: 3px solid darkblue;
+            margin: 100px auto;
+            background-color: lightblue;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* Student Name Class */
+        .student-name {
+            color: darkblue;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Student Information Class */
+        .student-info {
+            color: black;
+            font-size: 18px;
+            margin: 12px;
+        }
+
+        /* Button Class */
+        .button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 25px;
+            border: 2px solid navy;
+            margin: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: blue;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Main Profile Card -->
+    <div id="student-card">
+
+        <h1 class="student-name">Rahul Kumar</h1>
+
+        <p class="student-info">
+            Roll No: MCA102
+        </p>
+
+        <p class="student-info">
+            Course: MCA
+        </p>
+
+        <p class="student-info">
+            College: ABC University
+        </p>
+
+        <button class="button"
+            onclick="alert('Welcome to Rahul Kumar Profile!')">
+            View Profile
+        </button>
+
+    </div>
+
+</body>
+</html>
